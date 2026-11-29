@@ -1,9 +1,48 @@
 baseURL = 'https://appthere.com/'
 languageCode = 'en-us'
+defaultContentLanguage = 'en'
 title = 'AppThere'
 theme = 'appthere'
+disableKinds = ['taxonomy', 'term']
+
+[params]
+  description = 'AppThere builds lightweight, fast, cross-platform open-source software in memory-safe languages, with accessibility and internationalization as priorities.'
+  github = 'https://github.com/AppThere'
+
+[[menus.main]]
+  name = 'Loki Suite'
+  pageRef = '/loki'
+  weight = 10
+[[menus.main]]
+  name = 'Loki Text'
+  pageRef = '/loki/text'
+  weight = 20
+[[menus.main]]
+  name = 'About'
+  pageRef = '/about'
+  weight = 30
+[[menus.main]]
+  name = 'News'
+  pageRef = '/news'
+  weight = 40
+
+[[menus.footer]]
+  name = 'Research'
+  pageRef = '/research'
+  weight = 10
+[[menus.footer]]
+  name = 'RSS'
+  url = '/index.xml'
+  weight = 20
+[[menus.footer]]
+  name = 'GitHub'
+  url = 'https://github.com/AppThere'
+  weight = 30
 
 [markup]
   [markup.goldmark]
     [markup.goldmark.extensions]
       attributes = true
+  # Plain code blocks: readable in light and dark, with no highlighter colours.
+  [markup.highlight]
+    codeFences = false

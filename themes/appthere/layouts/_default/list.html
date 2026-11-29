@@ -1,15 +1,18 @@
 {{ define "main" }}
-  <h1>{{ .Title }}</h1>
-  {{ .Content }}
-  {{ range .Pages }}
-    <article>
-      <header>
-        <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
-      </header>
-      {{ .Summary }}
-      <footer>
-       <p><a href="{{ .RelPermalink }}">Read more&hellip;</a></p>
-      </footer>
-    </article>
-  {{ end }}
+{{ partial "page-header.html" . }}
+<div class="wrap narrow prose">
+  {{ partial "content.html" . }}
+  {{- if in (slice "news" "research") .Section }}
+  {{- if not .Pages }}
+  <p>Nothing has been published here yet.</p>
+  {{- end }}
+  {{- range .Pages.ByDate.Reverse }}
+  <article class="entry">
+    <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
+    <p class="meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time></p>
+    <p>{{ .Summary | plainify | htmlUnescape | truncate 240 }}</p>
+  </article>
+  {{- end }}
+  {{- end }}
+</div>
 {{ end }}

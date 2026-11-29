@@ -1,0 +1,17 @@
+[[apps]]
+  id = 'text'
+  summary = 'Word processing on phones, tablets, Chromebooks and desktops.'
+  status = 'Early · 0.1.0'
+  url = '/loki/text/'
+  action = 'About Loki Text'
+  repo = 'https://github.com/AppThere/loki-text'
+[[apps]]
+  id = 'grid'
+  summary = 'Spreadsheets and data.'
+  status = 'In development'
+  repo = 'https://github.com/AppThere/loki-grid'
+[[apps]]
+  id = 'decks'
+  summary = 'Presentations and slide shows.'
+  status = 'In development'
+  repo = 'https://github.com/AppThere/loki-decks'

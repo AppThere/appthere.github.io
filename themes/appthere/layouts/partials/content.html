@@ -1,0 +1,7 @@
+{{- /* Lets keyboard users scroll wide code blocks and tables. Tables are wrapped in a
+       scrolling region, numbered so that screen readers can tell them apart. */ -}}
+{{- $html := replace .Content "<pre>" `<pre tabindex="0">` }}
+{{- range $i, $part := split $html "<table>" }}
+  {{- if $i }}<div class="table-scroll" role="region" aria-label="Table {{ $i }}" tabindex="0"><table>{{ end }}
+  {{- replace $part "</table>" "</table></div>" | safeHTML }}
+{{- end -}}

@@ -1,0 +1,28 @@
+<ul class="cards" role="list">
+  {{- range $i, $app := site.Data.loki_apps.apps }}
+  {{- $name := printf "Loki %s" (title .id) }}
+  <li class="card app-{{ .id }}">
+    <div class="strip">
+      <span class="tab" aria-hidden="true">{{ printf "%02d" (add $i 1) }}</span>
+      {{- if .url }}
+      <a class="hud" href="{{ .repo }}" aria-label="{{ $name }} on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+      {{- end }}
+    </div>
+    <div class="card-body">
+      <div class="card-title">
+        <img src="{{ printf "img/loki-%s.svg" .id | relURL }}" alt="" width="64" height="64">
+        <div>
+          <h3>Loki <span>{{ title .id }}</span></h3>
+          <p>{{ .summary }}</p>
+        </div>
+      </div>
+      <p class="badge">{{ .status }}</p>
+      {{- if .url }}
+      <a class="button" href="{{ .url | relURL }}">{{ .action }}</a>
+      {{- else }}
+      <a class="button button-quiet" href="{{ .repo }}" aria-label="GitHub: {{ $name }}">GitHub <span aria-hidden="true">&nbsp;↗</span></a>
+      {{- end }}
+    </div>
+  </li>
+  {{- end }}
+</ul>

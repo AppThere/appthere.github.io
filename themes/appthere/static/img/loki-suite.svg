@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+  <title>loki-suite.svg</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path d="M140 32 L372 32 C431.647 32 480 80.353 480 140 L480 372 C480 431.647 431.647 480 372 480 L140 480 C80.353 480 32 431.647 32 372 L32 140 C32 80.353 80.353 32 140 32 Z" fill="#14172b"/>
+    <g>
+      <polyline points="134,118 134,378 394,378" fill="none" stroke="#4c8dff" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="228,118 228,284 394,284" fill="none" stroke="#ff6a94" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="322,118 322,190 394,190" fill="none" stroke="#ffc23a" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

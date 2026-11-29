@@ -1,0 +1,13 @@
+<header class="page-header">
+  <div class="wrap narrow">
+    <p class="hud">AppThere{{ with .Parent }}{{ if not .IsHome }} / {{ .Title }}{{ end }}{{ end }}</p>
+    {{- with .Params.icon }}
+    <img src="{{ printf "img/%s.svg" . | relURL }}" alt="" width="80" height="80">
+    {{- end }}
+    <h1>{{ .Title }}</h1>
+    {{- with .Params.lead }}<p class="lead">{{ . }}</p>{{ end }}
+    {{- if and (in (slice "news" "research") .Section) .IsPage (not .Date.IsZero) }}
+    <p class="meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time></p>
+    {{- end }}
+  </div>
+</header>
