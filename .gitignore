@@ -1,0 +1,2 @@
+# Hugo build output (CI builds the site on each push)
+/public/
