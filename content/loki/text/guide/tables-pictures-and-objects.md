@@ -81,13 +81,13 @@ The Format Shape pane is untried on a device.
 
 ## Equations
 
-**Insert › Equation** (**Alt+=**) starts an equation. Type it as text (for example `a^2+b^2=c^2`) and the **Equation** tab offers structures (fractions, scripts, roots, matrices and more), symbols, conversion between the typed and built-up forms, display or inline placement, justification and equation numbers.
+**Insert › Equation** starts an equation. Type it as text (for example `a^2+b^2=c^2`) and the **Equation** tab offers structures (fractions, scripts, roots, matrices and more), symbols, conversion between the typed and built-up forms, display or inline placement, justification and equation numbers.
 
 ## Symbols and special characters
 
 - **Insert › Symbol** has a menu of common symbols (©, ®, ™, °, ±, €, → and more). **More Symbols…** opens the Symbol dialog: sixteen sets of characters, a box for a character's code, recently used symbols, and the font to use. **Insert** keeps the dialog open for more.
 - The same group inserts a nonbreaking space or hyphen, an optional hyphen, an em dash, the copyright, registered and trademark signs, and an ellipsis.
-- Typing a character's hexadecimal code (such as `2192`) and pressing **Alt+X** turns it into the character (→). Pressing **Alt+X** after a character turns it back into its code.
+- **Toggle Unicode Character**, from the list of all commands, turns a character's hexadecimal code typed before the caret (such as `2192`) into the character (→), and a character back into its code. Its key, Alt+X, doesn't work yet.
 
 ## Dates, drop caps and other text
 

@@ -37,6 +37,8 @@ Except where the app uses the Mac menu bar, Loki Text also accepts a few of the 
 
 The tables below give the keys on Windows, Linux, Android and iOS with a keyboard. On a Mac, **Ctrl** in these tables means **⌘ Command** and **Alt** means **⌥ Option**, apart from the differences listed under [On a Mac](#on-a-mac). The list of all commands shows each command's shortcut for the device you're using.
 
+Keys marked *not yet* belong to their commands but don't work in this version of the app: Loki Text doesn't yet pass on shortcuts that use Alt without Ctrl, or Ctrl+Shift+> and Ctrl+Shift+<. Until it does, run those commands from the ribbon or the [list of all commands](#finding-any-command).
+
 You can change shortcuts in **Customize Keyboard**; see [Settings and customizing](/loki/text/guide/settings-and-customizing/).
 
 ### Files and windows
@@ -50,7 +52,7 @@ You can change shortcuts in **Customize Keyboard**; see [Settings and customizin
 | Print | Ctrl+P |
 | Close the document | Ctrl+W or Ctrl+F4 |
 | Show or hide the ribbon | Ctrl+F1 |
-| Search all commands | Alt+Q |
+| Search all commands | Alt, then Q |
 | Macros | Alt+F8 |
 
 ### Editing
@@ -80,7 +82,7 @@ You can change shortcuts in **Customize Keyboard**; see [Settings and customizin
 | Previous or next paragraph | Ctrl+Up, Ctrl+Down |
 | Start or end of the document | Ctrl+Home, Ctrl+End |
 | Select all | Ctrl+A |
-| Collapse the selection | Esc |
+| Collapse the selection | Esc *(not yet)* |
 | Extend the selection (press again to grow it) | F8 |
 | Column (block) selection | Ctrl+Shift+F8 |
 | Go To | F5 or Ctrl+Alt+G |
@@ -111,7 +113,7 @@ Hold **Shift** with any of the moving keys to select as you go.
 | Change case | Shift+F3 |
 | Highlight | Ctrl+Alt+H |
 | Go to the font box, the size box | Ctrl+Shift+F, Ctrl+Shift+P |
-| Grow or shrink the font | Ctrl+Shift+>, Ctrl+Shift+< |
+| Grow or shrink the font | Ctrl+Shift+>, Ctrl+Shift+< *(not yet)* |
 | Grow or shrink by 1 point | Ctrl+], Ctrl+[ |
 | Clear character formatting | Ctrl+Space |
 | Font dialog | Ctrl+D |
@@ -146,10 +148,10 @@ Hold **Shift** with any of the moving keys to select as you go.
 | Em dash | Ctrl+Alt+- |
 | ©, ®, ™ | Ctrl+Alt+C, Ctrl+Alt+R, Ctrl+Alt+T |
 | Ellipsis (…) | Ctrl+Alt+. |
-| Turn a character code into the character, or back | Alt+X |
-| Equation | Alt+= |
+| Turn a character code into the character, or back | Alt+X *(not yet)* |
+| Equation | Alt+= *(not yet)* |
 
-To use **Alt+X**, type a character's hexadecimal code (for example `2192`) and press Alt+X to get the character (→). Press it again with the caret after a character to see its code.
+**Toggle Unicode Character** turns a character's hexadecimal code typed just before the caret (for example `2192`) into the character (→), and back again. Its key, Alt+X, doesn't work yet, so run it from the list of all commands.
 
 ### Views
 
@@ -166,10 +168,10 @@ In Outline view:
 
 | Action | Keys |
 | --- | --- |
-| Expand, collapse | Alt+Shift+=, Alt+Shift+- |
-| Show headings to level 1 to 9 | Alt+Shift+1 to Alt+Shift+9 |
-| Show all | Alt+Shift+A |
-| First line only | Alt+Shift+L |
+| Expand, collapse | Alt+Shift+=, Alt+Shift+- *(not yet)* |
+| Show headings to level 1 to 9 | Alt+Shift+1 to Alt+Shift+9 *(not yet)* |
+| Show all | Alt+Shift+A *(not yet)* |
+| First line only | Alt+Shift+L *(not yet)* |
 
 ### Inserting and fields
 
@@ -178,8 +180,8 @@ In Outline view:
 | Link | Ctrl+K |
 | Bookmark | Ctrl+Shift+F5 |
 | Footnote, endnote | Ctrl+Alt+F, Ctrl+Alt+D |
-| Next footnote | Alt+Shift+> |
-| Date, time, page number field | Alt+Shift+D, Alt+Shift+T, Alt+Shift+P |
+| Next footnote | Alt+Shift+> *(not yet)* |
+| Date, time, page number field | Alt+Shift+D, Alt+Shift+T, Alt+Shift+P *(not yet)* |
 | Insert an empty field | Ctrl+F9 |
 | Update fields | F9 |
 | Show field codes for the whole document | Alt+F9 |
@@ -187,8 +189,8 @@ In Outline view:
 | Turn a field into plain text | Ctrl+Shift+F9 |
 | Lock, unlock a field | Ctrl+F11, Ctrl+Shift+F11 |
 | Next field, previous field | Alt+F1, Shift+F11 |
-| Link to Previous (headers and footers) | Alt+Shift+R |
-| Mark a citation, mark an index entry | Alt+Shift+I, Alt+Shift+X |
+| Link to Previous (headers and footers) | Alt+Shift+R *(not yet)* |
+| Mark a citation, mark an index entry | Alt+Shift+I, Alt+Shift+X *(not yet)* |
 
 ### Reviewing
 
@@ -205,11 +207,11 @@ In Outline view:
 
 | Action | Keys |
 | --- | --- |
-| Edit recipients | Alt+Shift+E |
-| Insert a merge field | Alt+Shift+F |
-| Preview results | Alt+Shift+K |
-| Finish and merge | Alt+Shift+N |
-| Print the merged documents | Alt+Shift+M |
+| Edit recipients | Alt+Shift+E *(not yet)* |
+| Insert a merge field | Alt+Shift+F *(not yet)* |
+| Preview results | Alt+Shift+K *(not yet)* |
+| Finish and merge | Alt+Shift+N *(not yet)* |
+| Print the merged documents | Alt+Shift+M *(not yet)* |
 
 ### Keys the app itself handles
 
@@ -238,7 +240,7 @@ These are the keys that differ on a Mac, apart from Ctrl becoming ⌘ and Alt be
 | New comment | ⌘⌥A or ⌘⌥M |
 | Spelling and grammar | F7 or ⌘⌥L |
 
-On a Mac, **⌘⇧S** is Save As rather than the Apply Styles box. These have no key on a Mac and are reached from the ribbon or the list of all commands: the ©, ® and ™ and ellipsis keys, Highlight, Word Count, the mail merge keys, Mark Citation and Mark Entry, Next Footnote, AutoText, Link to Previous, Search (Alt+Q), and First Line Only in Outline view.
+On a Mac, **⌘⇧S** is Save As rather than the Apply Styles box. These have no key on a Mac and are reached from the ribbon or the list of all commands: the ©, ® and ™ and ellipsis keys, Highlight, Word Count, the mail merge keys, Mark Citation and Mark Entry, Next Footnote, AutoText, Link to Previous, Search, and First Line Only in Outline view.
 
 Android and iOS use the Windows and Linux keys in the tables above, with Ctrl, when you use a keyboard.
 
