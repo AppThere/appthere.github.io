@@ -4,7 +4,7 @@
   {{ partial "content.html" . }}
   {{- if in (slice "news" "research") .Section }}
   {{- if not .Pages }}
-  <p>Nothing has been published here yet.</p>
+  <p>Nothing has been published here yet. To hear when something is, subscribe to the <a href="{{ "index.xml" | relURL }}">RSS feed</a> or follow <a href="{{ site.Params.github }}">AppThere on GitHub</a>.</p>
   {{- end }}
   {{- range .Pages.ByDate.Reverse }}
   <article class="entry">

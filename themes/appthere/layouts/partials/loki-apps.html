@@ -20,7 +20,7 @@
       {{- if .url }}
       <a class="button" href="{{ .url | relURL }}">{{ .action }}</a>
       {{- else }}
-      <a class="button button-quiet" href="{{ .repo }}" aria-label="GitHub: {{ $name }}">GitHub <span aria-hidden="true">&nbsp;↗</span></a>
+      <a class="button button-quiet" href="{{ .repo }}" aria-label="View source for {{ $name }} on GitHub">View source <span aria-hidden="true">&nbsp;↗</span></a>
       {{- end }}
     </div>
   </li>
