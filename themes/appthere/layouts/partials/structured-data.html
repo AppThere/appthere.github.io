@@ -1,0 +1,44 @@
+{{- /* schema.org data for search engines. Only facts the site states elsewhere. */ -}}
+{{- $org := dict
+  "@type" "Organization"
+  "@id" (printf "%s#organization" site.Home.Permalink)
+  "name" site.Title
+  "url" site.Home.Permalink
+  "logo" ("img/loki-suite-256.png" | absURL)
+  "sameAs" (slice site.Params.github) }}
+{{- $graph := slice }}
+{{- if .IsHome }}
+  {{- $graph = $graph | append $org }}
+  {{- $graph = $graph | append (dict
+    "@type" "WebSite"
+    "@id" (printf "%s#website" site.Home.Permalink)
+    "name" site.Title
+    "url" site.Home.Permalink
+    "description" site.Params.description
+    "inLanguage" site.LanguageCode
+    "publisher" (dict "@id" (printf "%s#organization" site.Home.Permalink))) }}
+{{- else }}
+  {{- /* Breadcrumbs: home, then each ancestor section, then this page. */}}
+  {{- $items := slice (dict "@type" "ListItem" "position" 1 "name" site.Title "item" site.Home.Permalink) }}
+  {{- $pos := 1 }}
+  {{- range .Ancestors.Reverse }}
+    {{- if not .IsHome }}
+      {{- $pos = add $pos 1 }}
+      {{- $items = $items | append (dict "@type" "ListItem" "position" $pos "name" .LinkTitle "item" .Permalink) }}
+    {{- end }}
+  {{- end }}
+  {{- $items = $items | append (dict "@type" "ListItem" "position" (add $pos 1) "name" .LinkTitle "item" .Permalink) }}
+  {{- $graph = $graph | append (dict "@type" "BreadcrumbList" "itemListElement" $items) }}
+  {{- with .Params.repo }}
+    {{- $graph = $graph | append (dict
+      "@type" "SoftwareSourceCode"
+      "name" $.Title
+      "description" $.Description
+      "url" $.Permalink
+      "codeRepository" .
+      "author" (dict "@id" (printf "%s#organization" site.Home.Permalink))) }}
+  {{- end }}
+{{- end }}
+{{- if and (ne .Kind "404") $graph }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $graph | jsonify | safeJS }}</script>
+{{- end }}

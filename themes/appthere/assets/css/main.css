@@ -64,7 +64,7 @@ main:focus { outline: none; }
 a { color: var(--link); text-underline-offset: 0.2em; }
 a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
-::selection { background: #2d81ff; color: #fff; }
+::selection { background: #1659c4; color: #fff; }
 img, svg { max-width: 100%; }
 h1, h2, h3 { line-height: 1.15; letter-spacing: -0.015em; text-wrap: balance; }
 h1 { font-size: clamp(2.25rem, 6vw, 3rem); font-weight: 750; margin: 0 0 1rem; }
@@ -109,6 +109,11 @@ nav ul { display: flex; flex-wrap: wrap; margin: 0; padding: 0; list-style: none
   .site-header nav a { min-height: 2.75rem; padding: 0; letter-spacing: 0.04em; white-space: nowrap; }
   .site-header nav span { padding-inline: 0.3rem; }
 }
+/* On very narrow screens, or when zoomed in, let the menu wrap instead of scrolling sideways. */
+@media (max-width: 22rem) {
+  .site-header nav ul { flex-wrap: wrap; }
+  .site-header nav li { flex: 1 1 50%; }
+}
 
 .site-footer { border-block-start: 1px solid var(--line); color: var(--muted); padding-block: 0.75rem; }
 .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 2rem; }
@@ -149,7 +154,7 @@ nav ul { display: flex; flex-wrap: wrap; margin: 0; padding: 0; list-style: none
 .card { display: flex; flex-direction: column; }
 .strip { display: flex; justify-content: space-between; align-items: center; min-height: 2.75rem; padding-inline: 1.25rem; border-block-end: 1px solid var(--line); }
 .tab { padding: 0 0.5rem; background: var(--tab, var(--ink)); color: var(--tab-ink, #0b0b0c); }
-.strip a { color: var(--muted); text-decoration: none; }
+.strip a { display: flex; align-items: center; min-height: 2.75rem; color: var(--muted); text-decoration: none; }
 .card-body { display: flex; flex: 1; flex-direction: column; align-items: flex-start; gap: 1rem; padding: 1.25rem; }
 .card-title { display: flex; align-items: center; gap: 1rem; }
 .card-title img { flex: none; }

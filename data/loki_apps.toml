@@ -3,7 +3,7 @@
   summary = 'Word processing on phones, tablets, Chromebooks and desktops.'
   status = 'Early · 0.1.0'
   url = '/loki/text/'
-  action = 'About Loki Text'
+  action = 'Read about Loki Text'
   repo = 'https://github.com/AppThere/loki-text'
 [[apps]]
   id = 'grid'

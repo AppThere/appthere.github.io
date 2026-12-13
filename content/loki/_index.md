@@ -1,9 +1,13 @@
 +++
 title = 'The Loki Suite'
-description = 'The goals of AppThere Loki, a family of open-source productivity and creative applications.'
+description = 'AppThere Loki is a family of open-source apps in early development: Loki Text for documents, Loki Grid for spreadsheets and Loki Decks for presentations.'
 lead = 'Loki is AppThere’s family of open-source applications: capable tools that respect your device, your files and your privacy.'
 icon = 'loki-suite'
 +++
+
+## Applications
+
+{{< loki-apps >}}
 
 ## What we're building toward
 
@@ -24,10 +28,6 @@ Loki apps are intended to be open source, to need no account, and to let you cre
 
 ### Accessible and international
 The suite inherits [AppThere's goals](/about/) for accessibility and internationalization. Shared interface code means an improvement there can benefit more than one app.
-
-## Applications
-
-{{< loki-apps >}}
 
 ## Built in the open, with thanks
 

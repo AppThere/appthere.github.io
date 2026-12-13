@@ -4,7 +4,7 @@
     <div>
       <p class="hud">AppThere / Loki</p>
       <h1 id="hero-title">Serious tools that travel light.</h1>
-      <p class="lead">An open-source application suite in development, designed to be fast and private on phones, tablets, Chromebooks and desktops.</p>
+      <p class="lead">Loki is an open-source suite of productivity apps for documents, spreadsheets and presentations, designed to be fast and private on phones, tablets, Chromebooks and desktops. It is in early development.</p>
       <p class="actions">
         <a class="button" href="{{ "loki/" | relURL }}">Explore the Loki Suite</a>
         <a class="button button-quiet" href="{{ site.Params.github }}">View on GitHub</a>
@@ -17,17 +17,36 @@
 <section class="band" aria-labelledby="apps-title">
   <div class="wrap">
     <div class="section-head">
-      <h2 id="apps-title">01 / The applications</h2>
+      <h2 id="apps-title"><span aria-hidden="true">01 / </span>The applications</h2>
       <p class="hud">In early development</p>
     </div>
     {{ partial "loki-apps.html" . }}
   </div>
 </section>
 
+<section class="band" aria-labelledby="text-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="text-title"><span aria-hidden="true">02 / </span>Where to start</h2>
+    </div>
+    <div class="feature app-text">
+      <img src="{{ "img/loki-text.svg" | relURL }}" alt="" width="144" height="144">
+      <div>
+        <h3>Loki <span class="accent">Text</span></h3>
+        <p>Loki Text is the furthest along: a word processor that puts phones and tablets first without leaving desktops behind. It is at version 0.1.0 with no published releases yet, so for now you can build it from source.</p>
+        <p class="actions">
+          <a class="button" href="{{ "loki/text/" | relURL }}">See goals and status</a>
+          <a class="button button-quiet" href="https://github.com/AppThere/loki-text">Get the source</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="band" aria-labelledby="principles-title">
   <div class="wrap">
     <div class="section-head">
-      <h2 id="principles-title">02 / What we're building toward</h2>
+      <h2 id="principles-title"><span aria-hidden="true">03 / </span>What we're building toward</h2>
     </div>
     <ul class="principles" role="list">
       <li><h3>Lightweight and fast</h3><p>Software that stays responsive on older and modest hardware.</p></li>
@@ -41,18 +60,20 @@
   </div>
 </section>
 
-<section class="band" aria-labelledby="text-title">
+<section class="band" aria-labelledby="involved-title">
   <div class="wrap">
     <div class="section-head">
-      <h2 id="text-title">03 / First up</h2>
+      <h2 id="involved-title"><span aria-hidden="true">04 / </span>Help build it</h2>
     </div>
-    <div class="feature app-text">
-    <img src="{{ "img/loki-text.svg" | relURL }}" alt="" width="144" height="144">
-    <div>
-      <h3>Loki <span class="accent">Text</span></h3>
-      <p>A word processor that puts phones and tablets first without leaving desktops behind. It is at version 0.1.0, with no published releases yet.</p>
-      <p class="actions"><a class="button" href="{{ "loki/text/" | relURL }}">Goals and current status</a></p>
-    </div>
+    <div class="feature">
+      <div>
+        <h3>Everything is developed in the open</h3>
+        <p>Bug reports, testing on real devices, translations and accessibility feedback all make a difference while the apps are young.</p>
+        <p class="actions">
+          <a class="button" href="https://github.com/AppThere/loki-text/issues">Report a Loki Text issue</a>
+          <a class="button button-quiet" href="{{ site.Params.github }}">Browse AppThere on GitHub</a>
+        </p>
+      </div>
     </div>
   </div>
 </section>
@@ -61,7 +82,7 @@
 <section class="band" aria-labelledby="news-title">
   <div class="wrap">
     <div class="section-head">
-      <h2 id="news-title">04 / Latest news</h2>
+      <h2 id="news-title"><span aria-hidden="true">05 / </span>Latest news</h2>
     </div>
     {{- range first 3 .ByDate.Reverse }}
     <article class="entry">

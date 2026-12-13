@@ -4,6 +4,13 @@ defaultContentLanguage = 'en'
 title = 'AppThere'
 theme = 'appthere'
 disableKinds = ['taxonomy', 'term']
+enableRobotsTXT = true
+
+# Feeds only where there are posts: the home page (everything) and the News and
+# Research sections, which opt in through their front matter.
+[outputs]
+  home = ['html', 'rss']
+  section = ['html']
 
 [params]
   description = 'AppThere builds lightweight, fast, cross-platform open-source software in memory-safe languages, with accessibility and internationalization as priorities.'
