@@ -30,6 +30,10 @@ All of the engine's commands can be reached from the app. Many currently open a 
 
 Status as of November 2026. The [project README](https://github.com/AppThere/loki-text#readme) and [issue tracker](https://github.com/AppThere/loki-text/issues) have the latest.
 
+## User guide
+
+The [Loki Text user guide](/loki/text/guide/) explains how to use the app as it is today: getting started, writing and formatting, tables and pictures, references and reviewing, views, files, keyboard shortcuts and settings. It says where a feature is unfinished or not yet tried on a device.
+
 ## How it's built
 
 The interface is written in Kotlin and shared across Android, iOS and desktop. It talks to the Rust engine, which handles the document model, layout, file formats and rendering, through a narrow C interface. The engine's workspace forbids `unsafe` Rust; the bridge to the interface needs it, so it is kept separate.

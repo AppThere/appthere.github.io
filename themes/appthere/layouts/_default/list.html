@@ -1,6 +1,12 @@
 {{ define "main" }}
 {{ partial "page-header.html" . }}
 <div class="wrap narrow prose">
+  {{- with .Params.status }}
+  <p class="status"><strong>Status:</strong> {{ . }}</p>
+  {{- end }}
+  {{- with .Params.repo }}
+  <p><a class="button" href="{{ . }}">Source and build instructions</a></p>
+  {{- end }}
   {{ partial "content.html" . }}
   {{- if in (slice "news" "research") .Section }}
   {{- if not .Pages }}
