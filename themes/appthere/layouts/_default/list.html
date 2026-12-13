@@ -4,8 +4,15 @@
   {{- with .Params.status }}
   <p class="status"><strong>Status:</strong> {{ . }}</p>
   {{- end }}
-  {{- with .Params.repo }}
-  <p><a class="button" href="{{ . }}">Source and build instructions</a></p>
+  {{- if or .Params.guide .Params.repo }}
+  <p class="actions">
+    {{- with .Params.guide }}
+    <a class="button" href="{{ . | relURL }}">Read the user guide</a>
+    {{- end }}
+    {{- with .Params.repo }}
+    <a class="button{{ if $.Params.guide }} button-quiet{{ end }}" href="{{ . }}">Source and build instructions</a>
+    {{- end }}
+  </p>
   {{- end }}
   {{ partial "content.html" . }}
   {{- if in (slice "news" "research") .Section }}

@@ -5,6 +5,7 @@ lead = 'An open-source word processor for phones, tablets, Chromebooks and deskt
 icon = 'loki-text'
 status = 'Early development (version 0.1.0). There are no published releases yet; you can build it from source.'
 repo = 'https://github.com/AppThere/loki-text'
+guide = '/loki/text/guide/'
 +++
 
 ## Goals
